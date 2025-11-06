@@ -1,0 +1,38 @@
+/n Descriptive Stats: electronics
+
+Number of products: 135
+Number of unique companies:126
+
+Price Statistics (USD):
+  Count: 135
+  Mean:  $70.53
+  Median: $6.29
+  Min:   $0.01
+  Max:   $4000.00
+  Std:   $403.30
+
+Rating Statistics:
+  Count: 118
+  Mean:  4.66/5.0
+  Median: 4.70/5.0
+  Min:   3.10/5.0
+  Max:   5.00/5.0
+
+Minimum Order Quantity Statistics:
+  Count: 135
+  Mean:  32 units
+  Median: 2 units
+  Min:   1 units
+  Max:   500 units
+
+🏢 Top 10 Suppliers:
+   1. Wenzhou Jinyi Password Lock Co., Ltd.              (3 products)
+   2. Shenzhen Yingtong Electronics Co., Ltd.            (2 products)
+   3. Suzhou Huanlian Electronic Technology Co., Ltd.    (2 products)
+   4. Shenzhen Heya Technology Limited                   (2 products)
+   5. Shenzhen Mufod Electronics Co., Ltd.               (2 products)
+   6. Guangdong Futina Electrical Co.,Ltd .              (2 products)
+   7. Shenzhen Bao 'an District Anjirui Electronic Firm( (2 products)
+   8. Shenzhen Baiyoudi Electronics Co., Ltd.            (2 products)
+   9. Dongguan You Electronic Technology Co., Ltd.       (1 products)
+  10. Shanghai Anbo-Bona Security Technology Co., Ltd.   (1 products)

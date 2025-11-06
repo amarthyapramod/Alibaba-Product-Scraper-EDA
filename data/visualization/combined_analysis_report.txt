@@ -1,0 +1,374 @@
+================================================================================
+📊 COMBINED ANALYSIS REPORT
+================================================================================
+
+
+
+============================================================
+ DESCRIPTIVE STATS - Combined Data
+============================================================
+Number of products: 546
+Unique suppliers: 453
+
+ Price Statistics (USD):
+  Mean:    $8770.50
+  Median:  $36.63
+  Min:     $0.01
+  Max:     $999000.00
+  Std Dev: $63743.46
+
+ Rating Statistics:
+  Mean:    4.47/5
+  Median:  4.70/5
+  Min:     2.70/5
+  Max:     5.00/5
+
+ Minimum Order Quantity Statistics:
+  Mean:    28 units
+  Median:  1 units
+  Min:     1 units
+  Max:     800 units
+
+Top 10 Suppliers:
+   1. Shenzhen Yihuida Technology Co., Ltd.              (5 products)
+   2. Shantou Zhongtian Trading Co., Ltd.                (4 products)
+   3. Minqing Hui Wangcai Cross-Border E-Commerce Store  (4 products)
+   4. Shenzhen Heya Technology Limited                   (4 products)
+   5. Wuhan Derun Zhigu Network Technology Co., Ltd.     (4 products)
+   6. Jining Rui Xing Sheng Electronic Technology Co., L (3 products)
+   7. Chaolian (shenzhen) Import And Export Co., Ltd.    (3 products)
+   8. Shenzhen Juxin Yunchuang Electronics Co., Ltd.     (3 products)
+   9. Shenzhen Yishanfa Technology Co., Ltd.             (3 products)
+  10. Chinooe Technology (shenzhen) Co., Ltd.            (3 products)
+
+
+============================================================
+ KEY INSIGHTS - Combined Data
+============================================================
+
+1️ High-Priced Products (>99th percentile: $174350.00):
+                                                                                                                 title  price_low             category                                                 company
+                                                      8mm Copper Rod Continuous Casting Machine SL8/30 Cable Machinery   200000.0 industrial_machinery           Shanghai Kabler International Trade Co., Ltd.
+                                     BBET Overhead Robotic Waterjet Cutting Industrial Machinery with Fixed Work Table   266000.0 industrial_machinery       Beijing Boxing Engineering & Technology Co., Ltd.
+Industrial Pulp Molding Machine for Tableware Tray Paper/Bagasse/Bamboo/Wood Core Pump PLC Bearing Gearbox Motor Gear"   267000.0 industrial_machinery        Longkou City Hongrun Packing Machinery Co., Ltd.
+            High Quality Fully Automatic 3 5 7 Ply Corrugated Cardboard Production Line For Package Box Making Machine   999000.0 industrial_machinery Hainan Baomingcheng Carton Printing Machinery Co., Ltd.
+                                                                                             Industrial Pellet Machine   700000.0 industrial_machinery                             YNIDYI ENTERPRISE CO., LTD.
+
+3️High MOQ Products (>95th percentile: 100 units):
+                                                                                                                      title  min_order_num  price_low    category
+            Wholesale Logo for Magnetic Wireless Power Bank 10000mAh Mobile Power Gift Compatible for Apple 5W Output Power            500       2.20 electronics
+              1.8L Top Quality Stainless Steel Electric Kettle Hotel Guest Room Automatic Shut Off Portable Electric Kettle            500       1.95 electronics
+                                                                                          Best Selling Consumer Electronics            500       5.50 electronics
+         Free Shippings Items LED Tech Electronic Items New Electronics Mini Pocket Power Bank with Type-C Plug 5000mAh 10W            500       3.00 electronics
+BAVIN HOT Super Power Electronics 1000W Fast Charge Station Outdoor Travel Night Portable Power Bank Station With LED Light            500     377.00 electronics
+
+4️Multi-Category Suppliers:
+  Guangzhou Shen Kang Electronic Technology Co., Ltd - 2 categories
+  Jining Rui Xing Sheng Electronic Technology Co., L - 2 categories
+  Shenzhen Heya Technology Limited                   - 2 categories
+  Shenzhen Juxin Yunchuang Electronics Co., Ltd.     - 2 categories
+  Shenzhen Sunny Chemical & Science Co., Ltd.        - 2 categories
+  Shenzhen Xiaodingdang Communication Electronics Co - 2 categories
+
+5️Best Value Categories (Rating/Price Ratio):
+  textiles             - Avg Price: $3.90, Avg Rating: 4.80/5
+  electronics          - Avg Price: $70.53, Avg Rating: 4.66/5
+  smartphone           - Avg Price: $81.29, Avg Rating: 3.90/5
+  industrial_machinery - Avg Price: $35053.40, Avg Rating: 4.76/5
+
+6️Top-Selling Products:
+                                                                                                                       title  sold_qty  price_low    category
+Wholesale 40s Pure Cotton Hotel Linen Fabric High-Density Combed Plain/Twill Weave Cloth Textile Customizable Knitted Design     16000       1.12    textiles
+               1.8L Top Quality Stainless Steel Electric Kettle Hotel Guest Room Automatic Shut Off Portable Electric Kettle      6000       1.95 electronics
+                                            Chinese 300gsm New Product Absorbent Fleece Painter Felt Cover Fleece Malervlies      5601       0.15    textiles
+         Soft Oled for iPhone 14promax Screen Replacement 13 14 15 16 Pro Max Original Move IC Display for iPhone 14 Pro Max      4037      19.99 electronics
+  Water Dispenser Pump Electric Pump Drinking Fountain USB Rechargeable Automatic Portable Dispensador De Agua Water Machine      3128       1.60 electronics
+ Audifo G01 Wireless Headphone Electronics Sport Earphone Neckband Magnetic Bass Headset Handsfree Earbuds with Mic Neckband      2891       1.00 electronics
+            Customized Stainless Steel Electronic Luggage Weighing Travel 50KG Travel Portable Digital Weight Luggage Scales      2853       1.65 electronics
+                 Viscose Polyester Multi Purposes Wipe Wave Pattern Disposable Wipes Kitchen Restaurant Cleaning Dish Towels      2650       0.55    textiles
+                                                                           Different Kinds of Components for Electronic Kits      2416       1.99 electronics
+                     2024 New Household Clothes Steamer Iron 1800 Watt Fast Heat up Portable Travel Handheld Garment Steamer      2301      13.40 electronics
+
+
+============================================================
+ DESCRIPTIVE STATS - electronics
+============================================================
+Number of products: 135
+Unique suppliers: 126
+
+ Price Statistics (USD):
+  Mean:    $70.53
+  Median:  $6.29
+  Min:     $0.01
+  Max:     $4000.00
+  Std Dev: $403.30
+
+ Rating Statistics:
+  Mean:    4.66/5
+  Median:  4.70/5
+  Min:     3.10/5
+  Max:     5.00/5
+
+ Minimum Order Quantity Statistics:
+  Mean:    32 units
+  Median:  2 units
+  Min:     1 units
+  Max:     500 units
+
+Top 10 Suppliers:
+   1. Wenzhou Jinyi Password Lock Co., Ltd.              (3 products)
+   2. Shenzhen Yingtong Electronics Co., Ltd.            (2 products)
+   3. Suzhou Huanlian Electronic Technology Co., Ltd.    (2 products)
+   4. Shenzhen Heya Technology Limited                   (2 products)
+   5. Shenzhen Mufod Electronics Co., Ltd.               (2 products)
+   6. Guangdong Futina Electrical Co.,Ltd .              (2 products)
+   7. Shenzhen Bao 'an District Anjirui Electronic Firm( (2 products)
+   8. Shenzhen Baiyoudi Electronics Co., Ltd.            (2 products)
+   9. Dongguan You Electronic Technology Co., Ltd.       (1 products)
+  10. Shanghai Anbo-Bona Security Technology Co., Ltd.   (1 products)
+
+
+============================================================
+ KEY INSIGHTS - electronics
+============================================================
+
+1️ High-Priced Products (>99th percentile: $1748.67):
+                                                                                                            title  price_low    category                                          company
+Modern Six Person Mobile Silent Cabin Smart Live Broadcast Room Mini Easy to Disassemble Silent Booth Phone Cabin     2434.0 electronics Foshan Chuangen Intelligent Technology Co., Ltd.
+                                                     Electronic Heating Lab Extraction Microwave Digestion System     4000.0 electronics          Changsha Yonglekang Equipment Co., Ltd.
+
+3️High MOQ Products (>95th percentile: 100 units):
+                                                                                                                      title  min_order_num  price_low    category
+            Wholesale Logo for Magnetic Wireless Power Bank 10000mAh Mobile Power Gift Compatible for Apple 5W Output Power            500       2.20 electronics
+              1.8L Top Quality Stainless Steel Electric Kettle Hotel Guest Room Automatic Shut Off Portable Electric Kettle            500       1.95 electronics
+                                                                                          Best Selling Consumer Electronics            500       5.50 electronics
+         Free Shippings Items LED Tech Electronic Items New Electronics Mini Pocket Power Bank with Type-C Plug 5000mAh 10W            500       3.00 electronics
+BAVIN HOT Super Power Electronics 1000W Fast Charge Station Outdoor Travel Night Portable Power Bank Station With LED Light            500     377.00 electronics
+
+5️Best Value Categories (Rating/Price Ratio):
+  electronics          - Avg Price: $70.53, Avg Rating: 4.66/5
+
+6️Top-Selling Products:
+                                                                                                                      title  sold_qty  price_low    category
+              1.8L Top Quality Stainless Steel Electric Kettle Hotel Guest Room Automatic Shut Off Portable Electric Kettle      6000       1.95 electronics
+        Soft Oled for iPhone 14promax Screen Replacement 13 14 15 16 Pro Max Original Move IC Display for iPhone 14 Pro Max      4037      19.99 electronics
+ Water Dispenser Pump Electric Pump Drinking Fountain USB Rechargeable Automatic Portable Dispensador De Agua Water Machine      3128       1.60 electronics
+Audifo G01 Wireless Headphone Electronics Sport Earphone Neckband Magnetic Bass Headset Handsfree Earbuds with Mic Neckband      2891       1.00 electronics
+           Customized Stainless Steel Electronic Luggage Weighing Travel 50KG Travel Portable Digital Weight Luggage Scales      2853       1.65 electronics
+                                                                          Different Kinds of Components for Electronic Kits      2416       1.99 electronics
+                    2024 New Household Clothes Steamer Iron 1800 Watt Fast Heat up Portable Travel Handheld Garment Steamer      2301      13.40 electronics
+               Kitchen Appliances Set Stock Kettle Water Heater 2.0L Big Capacity Electric Kettle With Stainless Steel Body      2156       1.90 electronics
+                                                         CF1/4W 1/6W 1/2W 1W 2W Carbon Film Resistance Carbon Film Resistor      2030       0.01 electronics
+            A6S TWS Earbuds Waterproof In-Ear Sport Gaming Headset Auriculares True Wireless Bluetooth Earphone A6S Earbuds      1625       1.38 electronics
+
+
+============================================================
+ DESCRIPTIVE STATS - smartphone
+============================================================
+Number of products: 140
+Unique suppliers: 87
+
+ Price Statistics (USD):
+  Mean:    $81.29
+  Median:  $59.88
+  Min:     $11.60
+  Max:     $999.00
+  Std Dev: $96.39
+
+ Rating Statistics:
+  Mean:    3.90/5
+  Median:  3.90/5
+  Min:     2.70/5
+  Max:     5.00/5
+
+ Minimum Order Quantity Statistics:
+  Mean:    8 units
+  Median:  1 units
+  Min:     1 units
+  Max:     500 units
+
+Top 10 Suppliers:
+   1. Shenzhen Yihuida Technology Co., Ltd.              (5 products)
+   2. Shantou Zhongtian Trading Co., Ltd.                (4 products)
+   3. Wuhan Derun Zhigu Network Technology Co., Ltd.     (4 products)
+   4. Minqing Hui Wangcai Cross-Border E-Commerce Store  (4 products)
+   5. Shenzhen Yishanfa Technology Co., Ltd.             (3 products)
+   6. Chinooe Technology (shenzhen) Co., Ltd.            (3 products)
+   7. Hangzhou Weilun Technology Co., Ltd.               (3 products)
+   8. Chaolian (shenzhen) Import And Export Co., Ltd.    (3 products)
+   9. Guangzhou Yuanduo International Trade Co., Ltd.    (2 products)
+  10. Shenzhen Shoulder Hong Renju Technology Co., Ltd.  (2 products)
+
+
+============================================================
+ KEY INSIGHTS - smartphone
+============================================================
+
+1️ High-Priced Products (>99th percentile: $338.87):
+                                                                                                           title  price_low   category                        company
+                     Wholesale Original Used New Cell Phone 15 Pro Smartphone Supplier 6.7 Inch 256/512GB/1T for      365.0 smartphone  Fuzhou Kebo Trading Co., Ltd.
+Original Used Smartphone Android Xiao17 Pro Max 16GB RAM Phones Mobile 5G Smart Phone Adreno 840 120Hz HDR Vivid      999.0 smartphone Xixun Trading (guangzhou) Ltd.
+
+3️High MOQ Products (>95th percentile: 5 units):
+                                                                                                                  title  min_order_num  price_low   category
+IF09-B Direct Factory Sale Kids Mini 62GB Expandable Smartphone Inch IPS Screen Dual Pixels Camera 1080p Built-in Games             10       11.6 smartphone
+                                                                                                            Smart Phone            500       60.0 smartphone
+                                                       Smartphone Mobile Phone Android Phone 5g 4g Phone Portable Phone             50       76.1 smartphone
+                                                                                                            Smart Phone            300       55.0 smartphone
+                                                                      Smartphone Mobile Phone Android Phone 5G 4G Phone             50       55.0 smartphone
+
+5️Best Value Categories (Rating/Price Ratio):
+  smartphone           - Avg Price: $81.29, Avg Rating: 3.90/5
+
+6️Top-Selling Products:
+                                                                                                                           title  sold_qty  price_low   category
+                        Ulefone Note16 Pro Smartphones 4+128gb Promotion at Bottom Price Android 13 4400mAh 6.5inch Mobile Phone       845      53.00 smartphone
+                                  New Global Version Smart Phone 4G 5G Goophone Android 10 Dual SIM Card 8GB+256GB Mobile Phones       448      60.00 smartphone
+    Fnban Low Price Global Version OEM C30 Pro 24GB+512GB Android Smartphones 5G Unlocked Cellphones Dual SIM Card Mobile Phones       388     130.00 smartphone
+     Hot Selling Phone 16 Pro Original 6.52" Inch 8GB RAM+8GB Virtual Memory+256GB ROM Full Display Mobile Cell Phone Smartphone       310      60.00 smartphone
+                                Factory Price S22 Ultra 4-Core Android 8.1 3G Network Phone 2GB+16GB Memory HD Camera Smartphone        94      40.00 smartphone
+     Real High Quality S25 Ultra Mobile Phone Best Selling 22+1TB 7.3 Inch Android 15 Cellphones Unlocked S25 Ultra Smart Phones        69      59.90 smartphone
+                   S26 ULTRA 5G Smartphone with 7.3 Inch Screen 108MP Camera 7800mAh Battery Dual Sim 1TB ROM Original Condition        45      68.80 smartphone
+Promotion Camon 40 Pro Waterproof Phone 8800mAh Battery 16GB + 1TB Storage 72MP + 108MP Camera GSM LTE Cellular English & French        41     170.00 smartphone
+                                Hot Selling New S24 Ultra 6.8" 8g 256GB 12G 512GB 6.8-inch Android Smartphone Telephone Portable        24      75.00 smartphone
+                     2025NEW S24 Ultra 5G Smartphone 7.3 Inch Full Screen 16GB+1TB Android Mobile Phones With Face ID Cell Phone        24      81.14 smartphone
+
+
+============================================================
+ DESCRIPTIVE STATS - industrial_machinery
+============================================================
+Number of products: 136
+Unique suppliers: 122
+
+ Price Statistics (USD):
+  Mean:    $35053.40
+  Median:  $3830.00
+  Min:     $0.01
+  Max:     $999000.00
+  Std Dev: $124404.52
+
+ Rating Statistics:
+  Mean:    4.76/5
+  Median:  4.90/5
+  Min:     3.00/5
+  Max:     5.00/5
+
+ Minimum Order Quantity Statistics:
+  Mean:    5 units
+  Median:  1 units
+  Min:     1 units
+  Max:     500 units
+
+Top 10 Suppliers:
+   1. Henan Jane Machinery Co., Ltd.                     (3 products)
+   2. Shandong China Trade Machinery Co., Ltd.           (3 products)
+   3. Henan Demma CNC Equipment Co., Ltd.                (2 products)
+   4. Dezhou Guanghe Machine Tool Co., Ltd.              (2 products)
+   5. Henan Wadley Cnc Machinery Inc                     (2 products)
+   6. TOPTECH SMAC MACHINERY LTD.                        (2 products)
+   7. Shandong Longchengda Electromechanical Equipment S (2 products)
+   8. Nanjing Juli Chemical Machinery Co., Ltd.          (2 products)
+   9. Longnan City Brotherholding Protective Equipment C (2 products)
+  10. Xuzhou Sunbright Electronic Technology Co., Ltd.   (2 products)
+
+
+============================================================
+ KEY INSIGHTS - industrial_machinery
+============================================================
+
+1️ High-Priced Products (>99th percentile: $709285.25):
+                                                                                                     title  price_low             category                                                          company
+High Quality Fully Automatic 3 5 7 Ply Corrugated Cardboard Production Line For Package Box Making Machine   999000.0 industrial_machinery          Hainan Baomingcheng Carton Printing Machinery Co., Ltd.
+                                                      Used Industrial Machinery 1250 Six-High Rolling Mill   714285.0 industrial_machinery Shandong Longchengda Electromechanical Equipment Sales Co., Ltd.
+
+3️High MOQ Products (>95th percentile: 2 units):
+                                                                                                                         title  min_order_num  price_low             category
+                               Factory Labor Construction Industrial Cotton Glove With Smooth Latex Coating Work Safety Gloves             24       0.16 industrial_machinery
+Tenfly Bean Grinding Coffee Machine , Touch Screen Stainless Steel Espresso Machine , Italy Home Coffee Machine Factory Custom            500      67.00 industrial_machinery
+                Machine Coffee Paper Cup Custom Logo Printed Paper Cups 8oz Disposable Double Wall Paper Coffee Cups With Lids             10       0.01 industrial_machinery
+                                                                      1.5KW/24FT Factory Floor Energy-saving Large Ceiling Fan              5    1215.00 industrial_machinery
+
+5️Best Value Categories (Rating/Price Ratio):
+  industrial_machinery - Avg Price: $35053.40, Avg Rating: 4.76/5
+
+6️Top-Selling Products:
+                                                                                                                          title  sold_qty  price_low             category
+            Void Fill Air Cushion Machine / Air Cushion Bags Making Machine / Air Bubble Film Filling Machines Air Pillow Maker        59      118.0 industrial_machinery
+                                               JUKI-8700 Good Condition Used Single Needle Lockstitch Industrial Sewing Machine        58      125.0 industrial_machinery
+              3 In 1 Automatic Production Plant Line Bottle Capping Packing Mineral Pure Water Bottling Liquid Filling Machines        22     7500.0 industrial_machinery
+                            Best Selling Embroidery Machine Computerized Industrial Sewing Machines Industry Machinery for Sale        11      699.0 industrial_machinery
+                                                               BKBK05 Full Automatic Beverage Drinks Juice Beer Canning Machine        11    12500.0 industrial_machinery
+                                                          Industrial Machinery Nail Making Machine Metal & Metallurgy Machinery        11    15999.0 industrial_machinery
+Thickness Adjustable Roti Machine Industrial Corn Tortilla Making Machine Maquina Para Hacer Tortillas De Maiz Tortilla Machine         8      680.0 industrial_machinery
+                                                             4D Hifu Latest 25000 Shots 4D Hifu Korea Face Lifting Hifu Machine         6     1000.0 industrial_machinery
+Industrial Single Head Sweet Potatoes Vegetable Cutter Cutting Machine Chopper Slicer Dicer Fruit Vegetable Processing Machines         5      335.0 industrial_machinery
+                                            1325 ATC Wood Door Engraving CNC Router Machine /Furniture Industry Using Hot Sales         4    10500.0 industrial_machinery
+
+
+============================================================
+ DESCRIPTIVE STATS - textiles
+============================================================
+Number of products: 135
+Unique suppliers: 124
+
+ Price Statistics (USD):
+  Mean:    $3.90
+  Median:  $1.99
+  Min:     $0.07
+  Max:     $120.00
+  Std Dev: $10.99
+
+ Rating Statistics:
+  Mean:    4.80/5
+  Median:  4.90/5
+  Min:     3.50/5
+  Max:     5.00/5
+
+ Minimum Order Quantity Statistics:
+  Mean:    67 units
+  Median:  3 units
+  Min:     1 units
+  Max:     800 units
+
+Top 10 Suppliers:
+   1. Foshan Meizhiyuan Textile Co., Ltd.                (2 products)
+   2. Jiaxing Fengshang Textile Co., Ltd.                (2 products)
+   3. Yiwu Jingtai Trading Co., Ltd.                     (2 products)
+   4. Shaoxing Keqiao East Silk Import & Export Co., Ltd (2 products)
+   5. Wujiang Tanqiu Yuanfeng Weaving Factory            (2 products)
+   6. JENNY TEXTILE                                      (2 products)
+   7. Guangdong Caijiang Textile Technology Co., Ltd.    (2 products)
+   8. Tongxiang Jiahe Trading Co., Ltd.                  (2 products)
+   9. Shaoxing Yunai Textile Co., Ltd.                   (2 products)
+  10. Hebei Baosheng Textile Co., Ltd.                   (2 products)
+
+
+============================================================
+ KEY INSIGHTS - textiles
+============================================================
+
+1️ High-Priced Products (>99th percentile: $34.46):
+                                                                                                                      title  price_low category                                        company
+Customized Outdoor Activity Portable Advertising Drone LED Flying Display Screen LED Magic Carpet Screen LED Textile Screen      120.0 textiles Beijing Shiny-Smartscreen Technology Co., Ltd.
+        Wholesale Japanese Linen Cotton Textiles Mixed Fabric for Outdoor Clothing & Dresses Elegant Outdoor Apparel Fabric       45.0 textiles                  TAENAKA PILE FABRICS co.,ltd.
+
+3️High MOQ Products (>95th percentile: 500 units):
+                                                                                                                title  min_order_num  price_low category
+Luxurious Moroccan Style Home Textile Fabric Upholstery Floral Glue Embossed Velvet Sofa Fabric for Furniture Textile            800       1.66 textiles
+                                                                    High Quality Fabrics/home Textile Fashion Fabrics            800       1.58 textiles
+
+5️Best Value Categories (Rating/Price Ratio):
+  textiles             - Avg Price: $3.90, Avg Rating: 4.80/5
+
+6️Top-Selling Products:
+                                                                                                                          title  sold_qty  price_low category
+   Wholesale 40s Pure Cotton Hotel Linen Fabric High-Density Combed Plain/Twill Weave Cloth Textile Customizable Knitted Design     16000       1.12 textiles
+                                               Chinese 300gsm New Product Absorbent Fleece Painter Felt Cover Fleece Malervlies      5601       0.15 textiles
+                    Viscose Polyester Multi Purposes Wipe Wave Pattern Disposable Wipes Kitchen Restaurant Cleaning Dish Towels      2650       0.55 textiles
+                                                                    100% Cotton Plain Baby Blanket Knitted Newborn Baby Blanket      1586       6.90 textiles
+                   High Quality Spunbond Tablecloth Parties Non Woven Print 50%/70%/100% PP Spunpbond Nonwoven Fabric TNT Cloth      1276       0.08 textiles
+     Customized 100% Polyester Liverpool Fabric Eco-Friendly Textile Materials for Tracksuit Soft Anti-Static Weft Thick Skirts      1000       2.45 textiles
+Henry Textiles 150 Width Cotton After Wash Jeans Fabric for Sewing Clothing Bags DIY Materials Denim Textiles Fabrics for Pants       190       2.90 textiles
+ wholesale in stock 150D thick twill Memory textile taffeta solid polyester water repellent Fabric for bomber jacket bag fabric       125       3.78 textiles
+                             Awning Sunshade Fabric Waterproof Outdoor Fabric Solution Dyed Polyester Fabric For Outdoor Canopy       112       1.88 textiles
+                     Summer Custom Satin Neck 100% Silk Scarf Luxury Real 5*86 CM Silk Scarves Wholesale Under Silk Scarf Hijab       106       4.50 textiles

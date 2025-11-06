@@ -1,0 +1,38 @@
+/n Descriptive Stats: smartphone
+
+Number of products: 140
+Number of unique companies:87
+
+Price Statistics (USD):
+  Count: 140
+  Mean:  $81.29
+  Median: $59.88
+  Min:   $11.60
+  Max:   $999.00
+  Std:   $96.39
+
+Rating Statistics:
+  Count: 137
+  Mean:  3.90/5.0
+  Median: 3.90/5.0
+  Min:   2.70/5.0
+  Max:   5.00/5.0
+
+Minimum Order Quantity Statistics:
+  Count: 140
+  Mean:  8 units
+  Median: 1 units
+  Min:   1 units
+  Max:   500 units
+
+🏢 Top 10 Suppliers:
+   1. Shenzhen Yihuida Technology Co., Ltd.              (5 products)
+   2. Shantou Zhongtian Trading Co., Ltd.                (4 products)
+   3. Wuhan Derun Zhigu Network Technology Co., Ltd.     (4 products)
+   4. Minqing Hui Wangcai Cross-Border E-Commerce Store  (4 products)
+   5. Shenzhen Yishanfa Technology Co., Ltd.             (3 products)
+   6. Chinooe Technology (shenzhen) Co., Ltd.            (3 products)
+   7. Hangzhou Weilun Technology Co., Ltd.               (3 products)
+   8. Chaolian (shenzhen) Import And Export Co., Ltd.    (3 products)
+   9. Guangzhou Yuanduo International Trade Co., Ltd.    (2 products)
+  10. Shenzhen Shoulder Hong Renju Technology Co., Ltd.  (2 products)

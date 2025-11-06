@@ -1,0 +1,38 @@
+/n Descriptive Stats: 
+
+Number of products: 546
+Number of unique companies:453
+
+Price Statistics (USD):
+  Count: 546
+  Mean:  $8770.50
+  Median: $36.63
+  Min:   $0.01
+  Max:   $999000.00
+  Std:   $63743.46
+
+Rating Statistics:
+  Count: 435
+  Mean:  4.47/5.0
+  Median: 4.70/5.0
+  Min:   2.70/5.0
+  Max:   5.00/5.0
+
+Minimum Order Quantity Statistics:
+  Count: 546
+  Mean:  28 units
+  Median: 1 units
+  Min:   1 units
+  Max:   800 units
+
+🏢 Top 10 Suppliers:
+   1. Shenzhen Yihuida Technology Co., Ltd.              (5 products)
+   2. Shantou Zhongtian Trading Co., Ltd.                (4 products)
+   3. Minqing Hui Wangcai Cross-Border E-Commerce Store  (4 products)
+   4. Shenzhen Heya Technology Limited                   (4 products)
+   5. Wuhan Derun Zhigu Network Technology Co., Ltd.     (4 products)
+   6. Jining Rui Xing Sheng Electronic Technology Co., L (3 products)
+   7. Chaolian (shenzhen) Import And Export Co., Ltd.    (3 products)
+   8. Shenzhen Juxin Yunchuang Electronics Co., Ltd.     (3 products)
+   9. Shenzhen Yishanfa Technology Co., Ltd.             (3 products)
+  10. Chinooe Technology (shenzhen) Co., Ltd.            (3 products)

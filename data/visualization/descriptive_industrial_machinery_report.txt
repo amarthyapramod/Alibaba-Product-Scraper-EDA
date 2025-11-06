@@ -1,0 +1,38 @@
+/n Descriptive Stats: industrial_machinery
+
+Number of products: 136
+Number of unique companies:122
+
+Price Statistics (USD):
+  Count: 136
+  Mean:  $35053.40
+  Median: $3830.00
+  Min:   $0.01
+  Max:   $999000.00
+  Std:   $124404.52
+
+Rating Statistics:
+  Count: 82
+  Mean:  4.76/5.0
+  Median: 4.90/5.0
+  Min:   3.00/5.0
+  Max:   5.00/5.0
+
+Minimum Order Quantity Statistics:
+  Count: 136
+  Mean:  5 units
+  Median: 1 units
+  Min:   1 units
+  Max:   500 units
+
+🏢 Top 10 Suppliers:
+   1. Henan Jane Machinery Co., Ltd.                     (3 products)
+   2. Shandong China Trade Machinery Co., Ltd.           (3 products)
+   3. Henan Demma CNC Equipment Co., Ltd.                (2 products)
+   4. Dezhou Guanghe Machine Tool Co., Ltd.              (2 products)
+   5. Henan Wadley Cnc Machinery Inc                     (2 products)
+   6. TOPTECH SMAC MACHINERY LTD.                        (2 products)
+   7. Shandong Longchengda Electromechanical Equipment S (2 products)
+   8. Nanjing Juli Chemical Machinery Co., Ltd.          (2 products)
+   9. Longnan City Brotherholding Protective Equipment C (2 products)
+  10. Xuzhou Sunbright Electronic Technology Co., Ltd.   (2 products)

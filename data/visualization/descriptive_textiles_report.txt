@@ -1,0 +1,38 @@
+/n Descriptive Stats: textiles
+
+Number of products: 135
+Number of unique companies:124
+
+Price Statistics (USD):
+  Count: 135
+  Mean:  $3.90
+  Median: $1.99
+  Min:   $0.07
+  Max:   $120.00
+  Std:   $10.99
+
+Rating Statistics:
+  Count: 98
+  Mean:  4.80/5.0
+  Median: 4.90/5.0
+  Min:   3.50/5.0
+  Max:   5.00/5.0
+
+Minimum Order Quantity Statistics:
+  Count: 135
+  Mean:  67 units
+  Median: 3 units
+  Min:   1 units
+  Max:   800 units
+
+🏢 Top 10 Suppliers:
+   1. Foshan Meizhiyuan Textile Co., Ltd.                (2 products)
+   2. Jiaxing Fengshang Textile Co., Ltd.                (2 products)
+   3. Yiwu Jingtai Trading Co., Ltd.                     (2 products)
+   4. Shaoxing Keqiao East Silk Import & Export Co., Ltd (2 products)
+   5. Wujiang Tanqiu Yuanfeng Weaving Factory            (2 products)
+   6. JENNY TEXTILE                                      (2 products)
+   7. Guangdong Caijiang Textile Technology Co., Ltd.    (2 products)
+   8. Tongxiang Jiahe Trading Co., Ltd.                  (2 products)
+   9. Shaoxing Yunai Textile Co., Ltd.                   (2 products)
+  10. Hebei Baosheng Textile Co., Ltd.                   (2 products)
